@@ -1,12 +1,12 @@
 Linki: 
-###Angular 8
+### Angular 8
 - https://angular.io/
 - https://blog.angularindepth.com/
 - https://netbasal.com/
 
-###Frontend ogólnie (JS, HTML, CSS)
+### Frontend ogólnie (JS, HTML, CSS)
 - https://www.w3schools.com/
 - https://developer.mozilla.org/en-US/
 
-###SCSS
+### SCSS
 - https://sass-lang.com/
