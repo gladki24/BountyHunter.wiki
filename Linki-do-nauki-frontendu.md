@@ -10,3 +10,6 @@ Linki:
 
 ### SCSS
 - https://sass-lang.com/
+
+### Lodash
+- https://lodash.com/
