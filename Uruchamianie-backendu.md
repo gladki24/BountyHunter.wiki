@@ -1,0 +1,1 @@
+https://github.com/gladki24/po-project/issues/6
