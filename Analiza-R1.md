@@ -26,8 +26,10 @@ Zleceniodawcy (Klienci) mają możliwość utworzenia zlecenia. Zlecenie może b
 Zlecenie może posiadać tylko jednego zleceniodawcę i zleceniobiorcę.
 
 ## Przyjmowanie zleceń
-Łowcy powinni dostać widok na który będą mogli przypisać się do zleceń dostępnych dla ich lokalizacji, którą zdefiniowali w trakcie rejestracji. Zlecenie do którego przypisał się BH przechodzi w stan przyjęte
+Łowcy powinni dostać widok na którym będą mogli przypisać się do zleceń dostępnych dla ich lokalizacji, którą zdefiniowali w trakcie rejestracji. Zlecenie do którego przypisał się BH przechodzi w stan przyjęte
 
 ## Widok przyjętych zleceń
+BH ma możliwość podglądu zleceń, których jest zleceniobiorcą. Na tym samym widoku powinien mieć możliwość potwierdzenia wykonania zadania. Potwierdzenie powinno przenieść zlecenie w status wykonane.
 
 ## Widok zleconych zleceń
+Klient ma możliwość poglądu, edycji swoich zleceń oraz podglądu statusów. Zlecenia które są w statusie wykonane powinny mieć możliwość zatwierdzenia przez klienta, że zostały wykonane.
