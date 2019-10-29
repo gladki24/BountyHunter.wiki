@@ -10,5 +10,19 @@ Ponadto jeżeli user wybierze rolę Bounty Huntera, dodatkowo będzie musiał wy
 W R1 będzie to tylko spójnik pomiędzy zleceniem na ofiarę a obszarem działalności BH. Każde zadanie usunięcia klienta, zlecone przez zleceniodawce będzie posiadać informację podaną przez zleceniodawcę o tym, gdzie się znajduję potencjalna ofiara, a BH będą mogli przyjąć zlecenia tylko z ich obszaru działania.
 
 ## Dodawanie zleceń
+Zleceniodawcy (Klienci) mają możliwość utworzenia zlecenia. Zlecenie może być w 5 różnych statusach: 
+- utworzone - dokument świeżo utworzony lub poprzedni zleceniobiorca nie żyje
+- przyjęte - dokument posiada przypisanego łowce
+- wykonane - łowca zatwierdza wykonanie zadania
+- zatwierdzone/zamknięte - klient potwierdza, że łowca wykonał zadanie
+- anulowane - zleceniodawca może anulować zlecenie lub zeleceniodawca padł ofiarą innego zlecenia
+
+###Tworzenie zlecenia
+- wybór ofiary
+- wybór jej lokalizacji
+- wysokość wynagrodzenia (w R2 dodamy walutę)
+- termin do jakiego ma zostać zrealizowane zadanie
+
+Zlecenie może posiadać tylko jednego zleceniodawcę i zleceniobiorcę.
 
 ## Przyjmowanie zleceń
