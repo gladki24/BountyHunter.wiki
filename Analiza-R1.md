@@ -26,4 +26,4 @@ Zleceniodawcy (Klienci) mają możliwość utworzenia zlecenia. Zlecenie może b
 Zlecenie może posiadać tylko jednego zleceniodawcę i zleceniobiorcę.
 
 ## Przyjmowanie zleceń
-Łowcy powinni dostać widok na który będą mogli przypisać się do zleceń dostępnych dla ich lokalizacji, którą zdefiniowali w trakcie rejestracji.
+Łowcy powinni dostać widok na który będą mogli przypisać się do zleceń dostępnych dla ich lokalizacji, którą zdefiniowali w trakcie rejestracji. Zlecenie do którego przypisał się BH przechodzi w stan przyjęte
