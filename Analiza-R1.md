@@ -5,11 +5,11 @@ W aplikacji mają znajdować się konta użytkowników. Każdy nowy użytkownik 
 - nazwę użytkownika => po której będzie rozpoznawany w systemie
 - hasło
 - rolę => jaką chce pełnić w systemie.
+- obszar działania (dla BH)
 
 ### Role:
 - Łowca głów
 - Klient (łowców głów)
-Ponadto jeżeli user wybierze rolę Bounty Huntera, dodatkowo będzie musiał wybrać swój obszar działania.
 
 ## Obszary działania
 W R1 będzie to tylko spójnik pomiędzy zleceniem na ofiarę a obszarem działalności BH. Każde zadanie usunięcia klienta, zlecone przez zleceniodawce będzie posiadać informację podaną przez zleceniodawcę o tym, gdzie się znajduję potencjalna ofiara, a BH będą mogli przyjąć zlecenia tylko z ich obszaru działania.
