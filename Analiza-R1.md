@@ -17,7 +17,7 @@ Zleceniodawcy (Klienci) mają możliwość utworzenia zlecenia. Zlecenie może b
 - zatwierdzone/zamknięte - klient potwierdza, że łowca wykonał zadanie
 - anulowane - zleceniodawca może anulować zlecenie lub zeleceniodawca padł ofiarą innego zlecenia
 
-###Tworzenie zlecenia
+### Tworzenie zlecenia
 - wybór ofiary
 - wybór jej lokalizacji
 - wysokość wynagrodzenia (w R2 dodamy walutę)
