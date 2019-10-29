@@ -33,3 +33,6 @@ BH ma możliwość podglądu zleceń, których jest zleceniobiorcą. Na tym samy
 
 ## Widok zleconych zleceń
 Klient ma możliwość poglądu, edycji swoich zleceń oraz podglądu statusów. Zlecenia które są w statusie wykonane powinny mieć możliwość zatwierdzenia przez klienta, że zostały wykonane.
+
+# Słownik
+- Ofiara - Łowca albo Klient
