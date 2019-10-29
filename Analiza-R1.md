@@ -1,7 +1,12 @@
 # Analiza
 
 ## Użytkownicy
-W aplikacji mają znajdować się konta użytkowników. Każdy nowy użytkownik będzie mógł zarejestrować się na stronie. W trakcie rejestracji user będzie musiał podać nazwę użytkownika po której będzie rozpoznawany w systemie, hasło, oraz rolę jaką chce pełnić w systemie. Rolę do wyboru będą dwie: 
+W aplikacji mają znajdować się konta użytkowników. Każdy nowy użytkownik będzie mógł zarejestrować się na stronie. W trakcie rejestracji user będzie musiał podać:
+- nazwę użytkownika => po której będzie rozpoznawany w systemie
+- hasło
+- rolę => jaką chce pełnić w systemie.
+
+### Role:
 - Łowca głów
 - Klient (łowców głów)
 Ponadto jeżeli user wybierze rolę Bounty Huntera, dodatkowo będzie musiał wybrać swój obszar działania.
