@@ -41,3 +41,40 @@ Klient ma możliwość poglądu, edycji swoich zleceń oraz podglądu statusów.
 
 # Słownik
 - Ofiara - Łowca albo Klient
+
+### 30.10 Wstępna wersja backendu:
+## Model:
+# Base
+Identifiable Entity -> wszystkie encje dziedziczą po tym obiekcie. Zawiera informacje o ID, Czasie utworzenia/modyfikacji, wersji.
+# Świat:
+Galaxy, Planet, District, PlaneType.
+Galaktyka ma wiele planet, planeta wiele dystryktów, do dystrytków przypisane są kontrakty.
+PlanetType to ENUM zawierający informacje o typie planety.
+# Osoby:
+Person, UserAccount, Victim, UserRole
+Person jest klasą abstrakcyjną z własną tabelą, zawiera podstawowe informacje o danej osobie. UserAccount i Victim to odpowiednio Łowca/Klient i Ofiara. UserAccount zawiera informacje o loginie/haśle, aktywności konta oraz jego roli. Victim zawiera informacje o wieku (?) ofiary, tym czy jest wrażliwa na moc oraz o poziomie zagrożenia jakie stanowi.
+Rozdzielamy na dwie klasy ponieważ Ofiara nie będzie miała konta (założenie). UserRole to ENUM z rolami użytkowników
+# Recenzje:
+Review
+Każdy kontrakt ma przypisaną do siebie (jeden do jeden) recenzje. Wystawia ją klient, zadowolony (lub nie) z wykonanej usługi.
+# Kontrakt:
+Contract, ContractStatus, Priority.
+Contract to kontrakt, encja trzyma wiele informacji. Kontrakt tworzy klient, łowca może go zaakceptować. Kontrakt ma informacje o ofierze, łowcy, kliencie, dystrykcie, recenzji. ContractStatus to ENUM z statusami kontraktu. Priority to ENUM z priorytetem kontraktu.
+# Dict
+Dict, DictType
+Dict to po prostu słownik, żeby móc sobie po definicje strzelać do bazy. DictType to ENUM z typem słownika.
+
+## DTO
+Warstwa DTO bliźniacza do modelu tylko operuje na DTO. Nie działamy w kontrolerach (resoursach) na encjach bo to anti-pattern. Zawsze zwracamy DTO. Docelowo powstanie pewnie więcej, do różnych wyszukiwartek czy formularzy.
+
+## Mapper
+Mapery pomiędzy encjami a DTO oparte na MapStruct.
+
+## Repository
+Utworzono bazowe repozytorium generyczne po którym dziedziczą wszystkie inne repozytoria. Repozytoria utworzone dla wszystkich encji
+
+## Service
+Utworzono bazowy serwis generyczny po którym dziedziczą wszystkie inne serwisy. Definiuje on podstawowe metody potrzebne w wszystkich serwisach (np. findAll). Serwisy utworzone dla wszystkich encji.
+
+## Resources (kontrollery)
+Utworzono kontrolery dla wszystkich encji. Opierają się zawsze na tym samym schemacie REST. Każdy posiada injectowany mapper i odpowiedni serwis. Utworzono bazowe metody Get, Post, Put, Delete dla wszystkich resources. Do rozbudowy o wszystkie potrzebne metody.
